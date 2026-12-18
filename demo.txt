@@ -1,3 +1,4 @@
 This is the first version we are creating.
 This is a demo model that we are currently launching.
 we are now adding sigin and login pages.
+now we are adding signup pages for google and apple account users.
